@@ -4,7 +4,7 @@
 
 <sup>1</sup>Southeast University &nbsp; <sup>2</sup>The Hong Kong University of Science and Technology &nbsp; <sup>3</sup>National University of Singapore
 
-[**Project page**](https://zhangyuanyang21.github.io/ReView-3DIS/) | arXiv (coming soon) | Code (coming soon) | [Video](static/videos/ReView_video.mp4)
+[**Project page**](https://zhangyuanyang21.github.io/ReView-3DIS/) | [**arXiv**](https://arxiv.org/abs/2611.38008) | [**PDF**](https://arxiv.org/pdf/2611.38008) | Code (coming soon) | [Video](static/videos/ReView_video.mp4)
 
 ![ReView teaser](static/images/teaser.png)
 
@@ -22,7 +22,7 @@ methods (OnlineAnySeg's released evaluation script).
 
 ## News
 
-- The paper will be available on arXiv soon.
+- The paper is available on arXiv: [arXiv:2611.38008](https://arxiv.org/abs/2611.38008).
 - Code will be released in this repository.
 
 ## Citation
@@ -31,7 +31,7 @@ methods (OnlineAnySeg's released evaluation script).
 @article{zhang2026review,
   title   = {ReView: Online Zero-Shot 3D Instance Segmentation by Revisiting Past Views},
   author  = {Zhang, Yuanyang and Yao, Li and Lin, Yijie and Wang, Xinchao},
-  journal = {arXiv preprint},
+  journal = {arXiv preprint arXiv:2611.38008},
   year    = {2026}
 }
 ```
